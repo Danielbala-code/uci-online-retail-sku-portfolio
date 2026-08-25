@@ -1,0 +1,12 @@
+# Source data is reproducible but not redistributed here.
+data/uci_online_retail/
+data/online_retail.zip
+
+# Generated Python files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
